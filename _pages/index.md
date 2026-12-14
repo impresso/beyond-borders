@@ -25,6 +25,7 @@ image:
 ## About
 <button class="button button1" onclick="window.location.href='https://impresso.github.io/beyond-borders/cfp';">Call for papers</button>
 <button class="button button1" onclick="window.location.href='https://impresso.github.io/beyond-borders/practical';">Practical informations</button>
+<button class="button button1" onclick="window.location.href='https://impresso.github.io/beyond-borders/registration';">Registration</button>
 <button class="button button1" onclick="window.location.href='https://impresso.github.io/beyond-borders/presentation';">About Impresso</button>
 
 <hr>
