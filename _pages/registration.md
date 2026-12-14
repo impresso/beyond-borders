@@ -18,7 +18,7 @@ Please complete the registration form below ([or click here to fill the form dir
 
 <hr>
 
-<iframe width="640" height="480"
+<iframe width="720" height="1200"
   src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=lZxaRJ0PU0mdsbxKRd0SIOcT-6bwKlRNsSSsQasGtDZUQ1pVSlZJOUJPTEJUNFM5OEtHV0tNVzBTMi4u&embed=true"
   style="border: none; max-width: 100%; max-height: 100vh;"
   allowfullscreen></iframe>
