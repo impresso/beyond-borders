@@ -1,5 +1,5 @@
 ---
-title: Conference registration
+title: Registration
 title_long: 
 permalink: /registration
 layout: index
