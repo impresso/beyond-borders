@@ -79,7 +79,7 @@ Beyond Borders invites researchers, cultural heritage professionals, and collect
 
 Historians from the Impresso team present case studies from their research with Impresso, a platform offering new ways to search, explore and analyse multilingual historical media collections. Across different topics, they reflect on the possibilities this opens and the methodological challenges it raises. A discussion with the project team follows, looking back on ten years of Impresso and, above all, looking ahead: What can we still not do with digitised media collections? Which methodological challenges remain unresolved? What do we expect from future research infrastructures? The session closes with a Q&A and an open discussion with the audience.
 
-**16:45–17:00** Open discussion and Day 1 wrap-up
+#### 16:45–17:00 Open discussion and Day 1 wrap-up
 
 **19:30–22:00** Social dinner (venue to be announced, self-paid)
 
@@ -87,7 +87,7 @@ Historians from the Impresso team present case studies from their research with 
 
 *University of Lausanne, room Geopolis-2355*
 
-**09:00–09:15** Day 1 recap and announcements
+#### 09:00–09:15 Day 1 recap and announcements
 
 #### 09:15–10:05 Session 5: Beyond the newspaper
 
@@ -113,5 +113,5 @@ Historians from the Impresso team present case studies from their research with 
 - Caio Mello & Áine Poland (University of Luxembourg), *Teaching media, history and digital humanities: A cross-disciplinary pedagogical methodology built on the Impresso Datalab*
 - Shu Wan (University at Buffalo), *Teaching the Media Burn Archive as Primary Sources in the History Classroom: Digitized Videotape and Cross-Media Historical Interpretation*
 
-**12:45–13:00** Closing session
+#### 12:45–13:00 Closing session
 
