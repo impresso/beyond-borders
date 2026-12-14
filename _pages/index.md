@@ -41,7 +41,7 @@ Beyond Borders invites researchers, cultural heritage professionals, and collect
 
 *EPFL, room BC410*
 
-**09:00–09:15** Welcome and introduction
+#### 09:00–09:15 Welcome and introduction
 
 #### 09:15–10:15 Session 1: Collections, asymmetry and source criticism
 
