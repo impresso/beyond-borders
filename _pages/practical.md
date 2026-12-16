@@ -13,17 +13,17 @@ image:
 ## About the conference
 
 ### Registration
-The conference is free of charge, but you'll need to register. More soon.
+The conference is free of charge, but registration is mandatory. Please fill the form on the [Registration page](https://impresso.github.io/beyond-borders/registration).
 
 ### Venue
-University of Lausanne, Switzerland. More soon.
+EPFL and University of Lausanne, Switzerland.
 
 ### Meals
 Coming soon.
 
 ### Online participation
 
-Coming soon.
+Online participation is possible, please register to the conference to receive connexion instructions.
 
 <hr>
 
