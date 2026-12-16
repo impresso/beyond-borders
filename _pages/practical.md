@@ -1,5 +1,5 @@
 ---
-title: Practical informations
+title: Practical information
 title_long: 
 permalink: /practical
 layout: index
